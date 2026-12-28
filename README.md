@@ -33,4 +33,4 @@ int main()
 
 ## Connect with Me  
 - [LinkedIn](https://www.linkedin.com/in/aravindhan-ks/)  
-<!-- - 💻 [Portfolio](#)  --> 
+- [Portfolio](https://aravindhan-ks.github.io/)
